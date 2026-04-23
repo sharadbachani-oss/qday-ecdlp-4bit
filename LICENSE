@@ -1,0 +1,36 @@
+Copyright (c) 2026 S. H. Bachani, Merlin Digital, Dubai, United Arab Emirates.
+
+ALL RIGHTS RESERVED.
+
+This repository contains artifacts submitted to the QDay Prize
+competition to substantiate a specific verifiable claim (4-bit ECDLP
+private-scalar recovery on IBM ibm_fez). The artifacts — including but
+not limited to the documentation, the Python verification scripts, the
+pre-transpiled QASM2 circuit files, the hardware-run metadata, and the
+simulation baselines — are made publicly readable for the sole purpose
+of allowing competition judges and third parties to verify the
+submitted claim.
+
+No license, express or implied, is granted under this publication to:
+
+  (a) copy, modify, or create derivative works of any material in this
+      repository beyond what is strictly necessary to verify the
+      submitted claim;
+  (b) use any material in this repository, in whole or in part, in any
+      commercial product or service;
+  (c) redistribute any material in this repository, in whole or in
+      part, in modified or unmodified form;
+  (d) reverse-engineer, decompile, or otherwise attempt to derive the
+      proprietary compilation procedure, Hamiltonian structure, domain-
+      encoding scheme, scaling architecture, or any other platform IP
+      from the artifacts in this repository;
+  (e) file derivative patent applications based on or incorporating
+      material from this repository.
+
+All patent rights, trade-secret rights, and other intellectual property
+rights in the broader platform from which these artifacts are derived
+are expressly reserved by the copyright holder. See NOTICE.md for the
+specific IP boundary of this submission.
+
+For any use beyond verification of the QDay submission, contact the
+copyright holder at the address above.

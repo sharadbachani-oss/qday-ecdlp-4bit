@@ -1,0 +1,54 @@
+{
+  "n_circuits": 6,
+  "register_qubits": 6,
+  "circuits": {
+    "1": {
+      "qasm_file": "circuit_k1.qasm",
+      "cx": 384,
+      "rz": 428,
+      "sx": 258,
+      "x": 0,
+      "depth": 651
+    },
+    "2": {
+      "qasm_file": "circuit_k2.qasm",
+      "cx": 379,
+      "rz": 444,
+      "sx": 270,
+      "x": 0,
+      "depth": 654
+    },
+    "3": {
+      "qasm_file": "circuit_k3.qasm",
+      "cx": 379,
+      "rz": 425,
+      "sx": 257,
+      "x": 0,
+      "depth": 647
+    },
+    "4": {
+      "qasm_file": "circuit_k4.qasm",
+      "cx": 384,
+      "rz": 420,
+      "sx": 252,
+      "x": 0,
+      "depth": 646
+    },
+    "5": {
+      "qasm_file": "circuit_k5.qasm",
+      "cx": 370,
+      "rz": 397,
+      "sx": 238,
+      "x": 0,
+      "depth": 631
+    },
+    "6": {
+      "qasm_file": "circuit_k6.qasm",
+      "cx": 387,
+      "rz": 432,
+      "sx": 256,
+      "x": 0,
+      "depth": 662
+    }
+  }
+}
